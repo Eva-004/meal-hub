@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+.btn{
+    padding: 10px;
+}
+.menu{
+    margin: 0 10px;
+    padding: 10px 16px;
+    font-size: 16px;
+}
